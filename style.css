@@ -14,4 +14,10 @@ body {
     align-items: center;
     justify-content: center;
     padding: 40px 16px;
+    color: #fff;
+}
+
+.canvas {
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, #693ba1 0%, #1f1f48 70%);
+
 }
