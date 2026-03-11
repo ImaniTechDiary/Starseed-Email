@@ -177,3 +177,59 @@ border-radius: 50%;
 .btn-secondary:hover {
     color: #fff;
 }
+
+
+/* Steps */
+.steps {
+    position: relative;
+    z-index: 1;
+    padding: 0 48px;
+    margin-bottom: 48px;
+}
+
+.steps-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14rem;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.25);
+    margin-bottom: 20px;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(168, 85, 247, 0.15);
+        border: 1px solid rgba(168, 85, 247, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Syne', sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        color: #a855f7;
+        flex-shrink: 0;
+        margin-top: 2px;
+    }
+    
+    .step-text strong {
+        display: block;
+        font-size: 14px;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.85);
+        margin-bottom: 2px;
+    }
+    
+    .step-text span {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.35);
+    }
